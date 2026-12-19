@@ -12,6 +12,7 @@ import 'package:compose/config/themes.dart';
 import 'package:compose/l10n/l10n.dart';
 import 'package:compose/widgets/app_lock.dart';
 import 'package:compose/widgets/layouts/call_overlay.dart';
+import 'package:compose/widgets/supabase_gate.dart';
 import 'package:compose/widgets/theme_builder.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
 import 'package:flutter_localizations/flutter_localizations.dart' as legacy;
@@ -118,8 +119,10 @@ class FluffyChatApp extends StatelessWidget {
           child: Matrix(
             clients: clients,
             store: store,
-            child: CallOverlay(
-              child: testWidget ?? child ?? const SizedBox.shrink(),
+            child: SupabaseGate(
+              child: CallOverlay(
+                child: testWidget ?? child ?? const SizedBox.shrink(),
+              ),
             ),
           ),
         ),
