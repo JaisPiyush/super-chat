@@ -1,6 +1,6 @@
 {
-    "name": "FluffyChat",
-    "short_name": "FluffyChat",
+    "name": "Compose",
+    "short_name": "Compose",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#FFFFFF",

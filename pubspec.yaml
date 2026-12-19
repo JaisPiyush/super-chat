@@ -3,7 +3,7 @@
 #
 # SPDX-License-Identifier: AGPL-3.0-or-later
 
-name: fluffychat
+name: compose
 description: Chat with your friends.
 publish_to: none
 # On version bump please also increase the build number (for F-Droid)
@@ -26,6 +26,7 @@ dependencies:
   device_info_plus: ^13.3.0
   dynamic_color: ^2.1.0
   emoji_picker_flutter: ^4.5.4
+  fcm_shared_isolate: 4.0.0
   file_picker: ^13.6.3
   file_selector: ^1.1.0
   flutter:
@@ -66,8 +67,6 @@ dependencies:
   managed_configurations: ^1.2.0
   material_ui: 1.14.0
   matrix: ^20.0.0
-  media_kit_libs_linux: ^1.2.1
-  media_kit_libs_windows_audio: ^1.0.9
   mime: ^2.1.0
   native_imaging: ^2.0.0
   ogg_caf_converter: ^0.4.1
@@ -135,10 +134,6 @@ flutter_launcher_icons:
   adaptive_icon_background: assets/logo/img/logo_background.png
   adaptive_icon_monochrome: assets/logo/img/logo_mono.png
   ios: true
-  macos:
-    generate: true
-  windows:
-    generate: true
   web:
     generate: true
     image_path: assets/logo/img/logo_standalone.png

@@ -3,11 +3,11 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/chat/event_info_dialog.dart';
-import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/adaptive_dialog_action.dart';
-import 'package:fluffychat/widgets/future_loading_dialog.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/pages/chat/event_info_dialog.dart';
+import 'package:compose/utils/matrix_sdk_extensions/matrix_locals.dart';
+import 'package:compose/widgets/adaptive_dialogs/adaptive_dialog_action.dart';
+import 'package:compose/widgets/future_loading_dialog.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 

@@ -5,9 +5,9 @@
 
 import 'dart:io';
 
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/client_manager.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/utils/client_manager.dart';
+import 'package:compose/utils/platform_infos.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:matrix/matrix.dart';
@@ -54,7 +54,7 @@ Future<Directory?> getFileStorageLocation() async {
     late final Directory temporaryDirectory;
     if (PlatformInfos.isIOS) {
       final containerPath = await PathProviderFoundation().getContainerPath(
-        appGroupIdentifier: 'group.im.fluffychat.app',
+        appGroupIdentifier: 'group.app.compose.chat',
       );
       temporaryDirectory = Directory(containerPath!);
     } else if (PlatformInfos.isLinux) {
@@ -142,7 +142,7 @@ Future<MatrixSdkDatabase> _constructDatabase(String clientName) async {
 Future<String> _getDatabaseDirectory() async {
   if (PlatformInfos.isIOS) {
     final containerPath = await PathProviderFoundation().getContainerPath(
-      appGroupIdentifier: 'group.im.fluffychat.app',
+      appGroupIdentifier: 'group.app.compose.chat',
     );
     if (containerPath == null) {
       Logs().w('No container path found for iOS app!');

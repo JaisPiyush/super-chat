@@ -3,15 +3,15 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/new_private_chat/new_private_chat.dart';
-import 'package:fluffychat/utils/localized_exception_extension.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
-import 'package:fluffychat/widgets/avatar.dart';
-import 'package:fluffychat/widgets/layouts/max_width_body.dart';
-import 'package:fluffychat/widgets/matrix.dart';
+import 'package:compose/config/app_config.dart';
+import 'package:compose/config/themes.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/pages/new_private_chat/new_private_chat.dart';
+import 'package:compose/utils/localized_exception_extension.dart';
+import 'package:compose/utils/platform_infos.dart';
+import 'package:compose/widgets/avatar.dart';
+import 'package:compose/widgets/layouts/max_width_body.dart';
+import 'package:compose/widgets/matrix.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:pretty_qr_code/pretty_qr_code.dart';

@@ -3,10 +3,10 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/fluffy_share.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_text_input_dialog.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/utils/fluffy_share.dart';
+import 'package:compose/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
+import 'package:compose/widgets/adaptive_dialogs/show_text_input_dialog.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_linkify/flutter_linkify.dart';
 import 'package:go_router/go_router.dart';

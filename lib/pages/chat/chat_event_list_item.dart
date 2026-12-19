@@ -4,13 +4,13 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:collection/collection.dart';
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/pages/chat/chat.dart';
-import 'package:fluffychat/pages/chat/events/message.dart';
-import 'package:fluffychat/utils/account_config.dart';
-import 'package:fluffychat/utils/date_time_extension.dart';
-import 'package:fluffychat/utils/matrix_sdk_extensions/filtered_timeline_extension.dart';
+import 'package:compose/config/app_config.dart';
+import 'package:compose/config/themes.dart';
+import 'package:compose/pages/chat/chat.dart';
+import 'package:compose/pages/chat/events/message.dart';
+import 'package:compose/utils/account_config.dart';
+import 'package:compose/utils/date_time_extension.dart';
+import 'package:compose/utils/matrix_sdk_extensions/filtered_timeline_extension.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 import 'package:scroll_to_index/scroll_to_index.dart';

@@ -3,14 +3,14 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/date_time_extension.dart';
-import 'package:fluffychat/utils/fluffy_share.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/adaptive_dialog_action.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_text_input_dialog.dart';
-import 'package:fluffychat/widgets/avatar.dart';
-import 'package:fluffychat/widgets/presence_builder.dart';
+import 'package:compose/config/themes.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/utils/date_time_extension.dart';
+import 'package:compose/utils/fluffy_share.dart';
+import 'package:compose/widgets/adaptive_dialogs/adaptive_dialog_action.dart';
+import 'package:compose/widgets/adaptive_dialogs/show_text_input_dialog.dart';
+import 'package:compose/widgets/avatar.dart';
+import 'package:compose/widgets/presence_builder.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_linkify/flutter_linkify.dart';
 import 'package:go_router/go_router.dart';

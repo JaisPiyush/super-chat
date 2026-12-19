@@ -3,15 +3,15 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/sign_in/view_model/model/public_homeserver_data.dart';
-import 'package:fluffychat/utils/localized_exception_extension.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
-import 'package:fluffychat/utils/sign_in_flows/oidc_login.dart';
-import 'package:fluffychat/utils/sign_in_flows/sso_login.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
-import 'package:fluffychat/widgets/matrix.dart';
+import 'package:compose/config/setting_keys.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/pages/sign_in/view_model/model/public_homeserver_data.dart';
+import 'package:compose/utils/localized_exception_extension.dart';
+import 'package:compose/utils/platform_infos.dart';
+import 'package:compose/utils/sign_in_flows/oidc_login.dart';
+import 'package:compose/utils/sign_in_flows/sso_login.dart';
+import 'package:compose/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
+import 'package:compose/widgets/matrix.dart';
 import 'package:flutter/foundation.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';

@@ -1,0 +1,14 @@
+id: whatsapp
+url: http://mautrix-whatsapp:29318
+as_token: TzwGUFhR3rN55TQvxzxr4TlBXwCamB20ifY3WmXls3fX2NHCMtqkEj0PYi3D1qHG
+hs_token: 6fmfPJrm8BuQGxD7bg4IHbLVwlGRQWkrwOwL9jqjYKHF62e4HrVf2wTMMVZIoChs
+sender_localpart: S1qs2RxhHiIVHtDHhaHwzQmEYT307Fz5
+rate_limited: false
+namespaces:
+    users:
+        - regex: ^@whatsappbot:localhost$
+          exclusive: true
+        - regex: ^@whatsapp_.*:localhost$
+          exclusive: true
+de.sorunome.msc2409.push_ephemeral: true
+receive_ephemeral: true

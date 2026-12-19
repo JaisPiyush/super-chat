@@ -3,19 +3,19 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/chat_details/chat_details.dart';
-import 'package:fluffychat/pages/chat_details/participant_list_item.dart';
-import 'package:fluffychat/pages/settings/settings.dart';
-import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
-import 'package:fluffychat/utils/verified_room_extension.dart';
-import 'package:fluffychat/widgets/avatar.dart';
-import 'package:fluffychat/widgets/chat_settings_popup_menu.dart';
-import 'package:fluffychat/widgets/future_loading_dialog.dart';
-import 'package:fluffychat/widgets/layouts/max_width_body.dart';
-import 'package:fluffychat/widgets/matrix.dart';
+import 'package:compose/config/app_config.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/pages/chat_details/chat_details.dart';
+import 'package:compose/pages/chat_details/participant_list_item.dart';
+import 'package:compose/pages/settings/settings.dart';
+import 'package:compose/utils/matrix_sdk_extensions/matrix_locals.dart';
+import 'package:compose/utils/platform_infos.dart';
+import 'package:compose/utils/verified_room_extension.dart';
+import 'package:compose/widgets/avatar.dart';
+import 'package:compose/widgets/chat_settings_popup_menu.dart';
+import 'package:compose/widgets/future_loading_dialog.dart';
+import 'package:compose/widgets/layouts/max_width_body.dart';
+import 'package:compose/widgets/matrix.dart';
 import 'package:flutter_linkify/flutter_linkify.dart';
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';

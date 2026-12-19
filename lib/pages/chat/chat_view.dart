@@ -5,21 +5,21 @@
 
 import 'dart:ui' as ui;
 
+import 'package:compose/config/themes.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/pages/chat/chat.dart';
+import 'package:compose/pages/chat/chat_app_bar_list_tile.dart';
+import 'package:compose/pages/chat/chat_app_bar_title.dart';
+import 'package:compose/pages/chat/chat_event_list.dart';
+import 'package:compose/pages/chat/pinned_events.dart';
+import 'package:compose/pages/chat/reply_display.dart';
+import 'package:compose/utils/account_config.dart';
+import 'package:compose/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
+import 'package:compose/widgets/chat_settings_popup_menu.dart';
+import 'package:compose/widgets/matrix.dart';
+import 'package:compose/widgets/mxc_image.dart';
+import 'package:compose/widgets/pulsating_widget.dart';
 import 'package:desktop_drop/desktop_drop.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/chat/chat.dart';
-import 'package:fluffychat/pages/chat/chat_app_bar_list_tile.dart';
-import 'package:fluffychat/pages/chat/chat_app_bar_title.dart';
-import 'package:fluffychat/pages/chat/chat_event_list.dart';
-import 'package:fluffychat/pages/chat/pinned_events.dart';
-import 'package:fluffychat/pages/chat/reply_display.dart';
-import 'package:fluffychat/utils/account_config.dart';
-import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
-import 'package:fluffychat/widgets/chat_settings_popup_menu.dart';
-import 'package:fluffychat/widgets/matrix.dart';
-import 'package:fluffychat/widgets/mxc_image.dart';
-import 'package:fluffychat/widgets/pulsating_widget.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 

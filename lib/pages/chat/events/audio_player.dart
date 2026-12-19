@@ -7,12 +7,12 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:async/async.dart';
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/utils/error_reporter.dart';
-import 'package:fluffychat/utils/file_description.dart';
-import 'package:fluffychat/utils/localized_exception_extension.dart';
-import 'package:fluffychat/utils/url_launcher.dart';
+import 'package:compose/config/app_config.dart';
+import 'package:compose/config/themes.dart';
+import 'package:compose/utils/error_reporter.dart';
+import 'package:compose/utils/file_description.dart';
+import 'package:compose/utils/localized_exception_extension.dart';
+import 'package:compose/utils/url_launcher.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_linkify/flutter_linkify.dart';
 import 'package:just_audio/just_audio.dart';

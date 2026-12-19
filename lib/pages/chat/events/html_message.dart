@@ -4,15 +4,15 @@
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
 import 'package:collection/collection.dart';
+import 'package:compose/config/setting_keys.dart';
+import 'package:compose/config/themes.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/utils/code_highlight_theme.dart';
+import 'package:compose/utils/event_checkbox_extension.dart';
+import 'package:compose/widgets/avatar.dart';
+import 'package:compose/widgets/future_loading_dialog.dart';
+import 'package:compose/widgets/mxc_image.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/code_highlight_theme.dart';
-import 'package:fluffychat/utils/event_checkbox_extension.dart';
-import 'package:fluffychat/widgets/avatar.dart';
-import 'package:fluffychat/widgets/future_loading_dialog.dart';
-import 'package:fluffychat/widgets/mxc_image.dart';
 import 'package:flutter_linkify/flutter_linkify.dart';
 import 'package:highlight/highlight.dart' show highlight;
 import 'package:html/dom.dart' as dom;

@@ -3,18 +3,18 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
+import 'package:compose/config/setting_keys.dart';
+import 'package:compose/config/themes.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/pages/chat/chat.dart';
+import 'package:compose/pages/chat/chat_event_list_item.dart';
+import 'package:compose/pages/chat/chat_invite_preview.dart';
+import 'package:compose/pages/chat/encryption_info.dart';
+import 'package:compose/pages/chat/seen_by_row.dart';
+import 'package:compose/pages/chat/typing_indicators.dart';
+import 'package:compose/utils/matrix_sdk_extensions/filtered_timeline_extension.dart';
+import 'package:compose/utils/platform_infos.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/chat/chat.dart';
-import 'package:fluffychat/pages/chat/chat_event_list_item.dart';
-import 'package:fluffychat/pages/chat/chat_invite_preview.dart';
-import 'package:fluffychat/pages/chat/encryption_info.dart';
-import 'package:fluffychat/pages/chat/seen_by_row.dart';
-import 'package:fluffychat/pages/chat/typing_indicators.dart';
-import 'package:fluffychat/utils/matrix_sdk_extensions/filtered_timeline_extension.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
 import 'package:material_ui/material_ui.dart';
 
 class ChatEventList extends StatelessWidget {

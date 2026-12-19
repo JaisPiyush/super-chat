@@ -8,11 +8,11 @@ import 'dart:isolate';
 import 'dart:ui';
 
 import 'package:collection/collection.dart';
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/client_manager.dart';
-import 'package:fluffychat/utils/notifications/push_helper.dart';
+import 'package:compose/config/app_config.dart';
+import 'package:compose/config/setting_keys.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/utils/client_manager.dart';
+import 'package:compose/utils/notifications/push_helper.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:flutter_vodozemac/flutter_vodozemac.dart' as vod;
 import 'package:go_router/go_router.dart';

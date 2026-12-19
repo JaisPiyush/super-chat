@@ -6,10 +6,10 @@
 import 'dart:convert';
 import 'dart:math';
 
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/client_manager.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
+import 'package:compose/config/setting_keys.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/utils/client_manager.dart';
+import 'package:compose/utils/platform_infos.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
@@ -18,7 +18,7 @@ import 'package:matrix/matrix.dart';
 const _passwordStorageKey = 'database_password';
 
 const iosOptions = IOSOptions(
-  groupId: 'group.im.fluffychat.app',
+  groupId: 'group.app.compose.chat',
   accessibility: .first_unlock,
 );
 

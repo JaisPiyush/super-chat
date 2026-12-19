@@ -1,0 +1,42 @@
+# Minimal Synapse config for development / small self-hosted setups.
+# CHANGE server_name BEFORE FIRST START when self-hosting; it cannot be changed later.
+server_name: "localhost"
+public_baseurl: "http://localhost:8008/"
+pid_file: /data/homeserver.pid
+report_stats: false
+signing_key_path: "/data/signing.key"  # generated on first start
+media_store_path: /data/media_store
+
+listeners:
+  - port: 8008
+    tls: false
+    type: http
+    x_forwarded: true
+    bind_addresses: ["0.0.0.0"]
+    resources:
+      - names: [client, federation]
+        compress: false
+
+database:
+  name: psycopg2
+  args:
+    user: postgres
+    password: postgres   # must match POSTGRES_PASSWORD in .env
+    database: synapse
+    host: postgres
+    cp_min: 5
+    cp_max: 10
+
+# Dev defaults: open registration. Disable for a public server.
+enable_registration: true
+enable_registration_without_verification: true
+
+# Bridges
+app_service_config_files:
+  - /appservices/whatsapp.yaml
+
+suppress_key_server_warning: true
+
+# Allow Synapse to call the push gateway (Sygnal) on localhost; loopback is blocked by default.
+ip_range_whitelist:
+  - "127.0.0.1/32"

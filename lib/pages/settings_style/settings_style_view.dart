@@ -5,17 +5,17 @@
 
 import 'dart:ui';
 
+import 'package:compose/config/setting_keys.dart';
+import 'package:compose/config/themes.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/pages/chat/events/state_message.dart';
+import 'package:compose/utils/account_config.dart';
+import 'package:compose/utils/color_value.dart';
+import 'package:compose/widgets/avatar.dart';
+import 'package:compose/widgets/layouts/max_width_body.dart';
+import 'package:compose/widgets/matrix.dart';
+import 'package:compose/widgets/mxc_image.dart';
 import 'package:dynamic_color/dynamic_color.dart';
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/chat/events/state_message.dart';
-import 'package:fluffychat/utils/account_config.dart';
-import 'package:fluffychat/utils/color_value.dart';
-import 'package:fluffychat/widgets/avatar.dart';
-import 'package:fluffychat/widgets/layouts/max_width_body.dart';
-import 'package:fluffychat/widgets/matrix.dart';
-import 'package:fluffychat/widgets/mxc_image.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';
 

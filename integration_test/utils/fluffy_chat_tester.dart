@@ -3,8 +3,8 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/main.dart' as app;
-import 'package:fluffychat/widgets/fluffy_chat_app.dart';
+import 'package:compose/main.dart' as app;
+import 'package:compose/widgets/fluffy_chat_app.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 

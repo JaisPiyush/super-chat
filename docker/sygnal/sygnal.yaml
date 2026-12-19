@@ -1,0 +1,50 @@
+# Sygnal push gateway config. Docs: https://github.com/matrix-org/sygnal
+# Pusher app_id values must match the app IDs below
+# (app config: pushNotificationsAppId = app.compose.chat).
+http:
+  bind_addresses: ['0.0.0.0']
+  port: 5001
+
+log:
+  setup:
+    version: 1
+    formatters:
+      normal:
+        format: "%(asctime)s [%(process)d] %(levelname)-5s %(name)s %(message)s"
+    handlers:
+      stdout:
+        class: logging.StreamHandler
+        formatter: normal
+        stream: ext://sys.stdout
+    loggers:
+      sygnal:
+        propagate: true
+        level: INFO
+    root:
+      handlers: [stdout]
+      level: INFO
+    disable_existing_loggers: false
+  access:
+    x_forwarded_for: false
+
+metrics:
+  prometheus:
+    enabled: false
+
+apps:
+  # Android (FCM HTTP v1). Put the Firebase service-account JSON at
+  # docker/sygnal/secrets/fcm-service-account.json and set project_id.
+  app.compose.chat:
+    type: gcm
+    api_version: v1
+    project_id: compose-4d32d
+    service_account_file: /secrets/fcm-service-account.json
+
+  # iOS (APNs, token auth). Uncomment and fill in; put the .p8 key in secrets/.
+  # app.compose.chat.ios:
+  #   type: apns
+  #   keyfile: /secrets/apns-key.p8
+  #   key_id: YOUR_KEY_ID
+  #   team_id: YOUR_TEAM_ID
+  #   topic: app.compose.chat
+  #   platform: production   # or sandbox for debug builds

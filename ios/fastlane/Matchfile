@@ -5,7 +5,7 @@ storage_mode("git")
 
 type("appstore") # The default type, can be: appstore, adhoc, enterprise or development
 
-app_identifier(["im.fluffychat.app", "im.fluffychat.app.FluffyChat-Share", "im.fluffychat.app.Notification-Service-Extension"])
+app_identifier(["app.compose.chat", "app.compose.chat.Share", "app.compose.chat.Notification-Service-Extension"])
 # username("user@fastlane.tools") # Your Apple Developer Portal username
 
 # For all available options run `fastlane match --help`

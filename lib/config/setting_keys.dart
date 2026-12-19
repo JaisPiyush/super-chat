@@ -6,7 +6,7 @@
 import 'dart:convert';
 
 import 'package:async/async.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
+import 'package:compose/utils/platform_infos.dart';
 import 'package:flutter/foundation.dart';
 import 'package:http/http.dart' as http;
 import 'package:managed_configurations/managed_configurations.dart';
@@ -17,80 +17,80 @@ enum AppSettings<T> {
   textMessageMaxLength<int>('textMessageMaxLength', 16384),
 
   /// Max lines for unselected HTML/text bubbles; 0 = unlimited (no fade).
-  messagePreviewMaxLines<int>('chat.fluffy.message_preview_max_lines', 50),
+  messagePreviewMaxLines<int>('app.compose.message_preview_max_lines', 50),
   audioRecordingNumChannels<int>('audioRecordingNumChannels', 1),
   audioRecordingAutoGain<bool>('audioRecordingAutoGain', true),
   audioRecordingEchoCancel<bool>('audioRecordingEchoCancel', false),
   audioRecordingNoiseSuppress<bool>('audioRecordingNoiseSuppress', true),
   audioRecordingBitRate<int>('audioRecordingBitRate', 64000),
   audioRecordingSamplingRate<int>('audioRecordingSamplingRate', 48000),
-  showNoGoogle<bool>('chat.fluffy.show_no_google', false),
-  unifiedPushRegistered<bool>('chat.fluffy.unifiedpush.registered', false),
-  unifiedPushEndpoint<String>('chat.fluffy.unifiedpush.endpoint', ''),
+  showNoGoogle<bool>('app.compose.show_no_google', false),
+  unifiedPushRegistered<bool>('app.compose.unifiedpush.registered', false),
+  unifiedPushEndpoint<String>('app.compose.unifiedpush.endpoint', ''),
   pushNotificationsGatewayUrl<String>(
     'pushNotificationsGatewayUrl',
-    'https://push.fluffychat.im/_matrix/push/v1/notify',
+    'http://localhost:5001/_matrix/push/v1/notify',
   ),
   pushNotificationsPusherFormat<String>(
     'pushNotificationsPusherFormat',
     'event_id_only',
   ),
-  renderHtml<bool>('chat.fluffy.renderHtml', true),
-  fontSizeFactor<double>('chat.fluffy.font_size_factor', 1.0),
-  hideRedactedEvents<bool>('chat.fluffy.hideRedactedEvents', false),
-  hideUnknownEvents<bool>('chat.fluffy.hideUnknownEvents', true),
-  autoplayImages<bool>('chat.fluffy.autoplay_images', true),
-  sendTypingNotifications<bool>('chat.fluffy.send_typing_notifications', true),
-  sendPublicReadReceipts<bool>('chat.fluffy.send_public_read_receipts', true),
-  swipeRightToLeftToReply<bool>('chat.fluffy.swipeRightToLeftToReply', true),
-  sendOnEnter<bool>('chat.fluffy.send_on_enter', false),
-  displayNavigationRail<bool>('chat.fluffy.display_navigation_rail', false),
-  shareKeysWith<String>('chat.fluffy.share_keys_with_2', 'all'),
+  renderHtml<bool>('app.compose.renderHtml', true),
+  fontSizeFactor<double>('app.compose.font_size_factor', 1.0),
+  hideRedactedEvents<bool>('app.compose.hideRedactedEvents', false),
+  hideUnknownEvents<bool>('app.compose.hideUnknownEvents', true),
+  autoplayImages<bool>('app.compose.autoplay_images', true),
+  sendTypingNotifications<bool>('app.compose.send_typing_notifications', true),
+  sendPublicReadReceipts<bool>('app.compose.send_public_read_receipts', true),
+  swipeRightToLeftToReply<bool>('app.compose.swipeRightToLeftToReply', true),
+  sendOnEnter<bool>('app.compose.send_on_enter', false),
+  displayNavigationRail<bool>('app.compose.display_navigation_rail', false),
+  shareKeysWith<String>('app.compose.share_keys_with_2', 'all'),
   noEncryptionWarningShown<bool>(
-    'chat.fluffy.no_encryption_warning_shown',
+    'app.compose.no_encryption_warning_shown',
     false,
   ),
-  displayChatDetailsColumn('chat.fluffy.display_chat_details_column', false),
+  displayChatDetailsColumn('app.compose.display_chat_details_column', false),
   // AppConfig-mirrored settings
-  applicationName<String>('chat.fluffy.application_name', 'FluffyChat'),
+  applicationName<String>('app.compose.application_name', 'Compose'),
   defaultHomeserver<String>(
-    'chat.fluffy.default_homeserver',
+    'app.compose.default_homeserver',
     String.fromEnvironment(
       'SUPERCHAT_HOMESERVER',
       defaultValue: 'http://192.168.1.36:8008',
     ),
   ),
   // colorSchemeSeed stored as ARGB int
-  colorSchemeSeedInt<int>('chat.fluffy.color_scheme_seed', 0xFF5625BA),
+  colorSchemeSeedInt<int>('app.compose.color_scheme_seed', 0xFF5625BA),
   emojiSuggestionLocale<String>('emoji_suggestion_locale', ''),
-  enableSoftLogout<bool>('chat.fluffy.enable_soft_logout', true),
-  enableMatrixNativeOIDC<bool>('chat.fluffy.enable_matrix_native_oidc', true),
-  presetHomeserver<String>('chat.fluffy.preset_homeserver', ''),
-  welcomeText<String>('chat.fluffy.welcome_text', ''),
-  website<String>('chat.fluffy.website_url', 'https://fluffychat.im'),
+  enableSoftLogout<bool>('app.compose.enable_soft_logout', true),
+  enableMatrixNativeOIDC<bool>('app.compose.enable_matrix_native_oidc', true),
+  presetHomeserver<String>('app.compose.preset_homeserver', ''),
+  welcomeText<String>('app.compose.welcome_text', ''),
+  website<String>('app.compose.website_url', 'https://fluffychat.im'),
   logoUrl<String>(
-    'chat.fluffy.logo_url',
+    'app.compose.logo_url',
     'https://fluffychat.im/assets/favicon.png',
   ),
   privacyPolicy<String>(
-    'chat.fluffy.privacy_policy_url',
+    'app.compose.privacy_policy_url',
     'https://fluffychat.im/privacy',
   ),
-  tos<String>('chat.fluffy.tos_url', 'https://fluffychat.im/tos'),
-  sendTimelineEventTimeout<int>('chat.fluffy.send_timeline_event_timeout', 15),
-  webNotificationSound<bool>('chat.fluffy.web_notification_sound', true),
-  chatFilter<String>('chat.fluffy.chat_filter', 'allChats'),
-  hideRoomsInSpaces<bool>('chat.fluffy.hideRoomsInSpaces', false),
-  showThumbnailsInTimeline<bool>('chat.fluffy.showThumbnailsInTimeline', true),
-  doubleTapToReact<bool>('chat.fluffy.double_tap_to_react', false),
-  doubleTapReaction<String>('chat.fluffy.double_tap_reaction', '❤️'),
-  benchmarksInLogs<bool>('chat.fluffy.benchmarks_in_logs', false),
-  autoSendErrorReports<bool?>('chat.fluffy.auto_send_eror_reports', null),
-  knownErrorHashes<List<String>>('chat.fluffy.known_crash_hashes', []),
-  checkForUpdates<bool>('chat.fluffy.check_for_updates', true),
-  lastUpdateCheckDate<String>('chat.fluffy.last_update_check_date', ''),
-  fallbackLiveKitInstance<String>('chat.fluffy.fallback_live_kit_instance', ''),
-  roomCreationMaxInvite<int>('chat.fluffy.room_creation_max_invite', 10);
+  tos<String>('app.compose.tos_url', 'https://fluffychat.im/tos'),
+  sendTimelineEventTimeout<int>('app.compose.send_timeline_event_timeout', 15),
+  webNotificationSound<bool>('app.compose.web_notification_sound', true),
+  chatFilter<String>('app.compose.chat_filter', 'allChats'),
+  hideRoomsInSpaces<bool>('app.compose.hideRoomsInSpaces', false),
+  showThumbnailsInTimeline<bool>('app.compose.showThumbnailsInTimeline', true),
+  doubleTapToReact<bool>('app.compose.double_tap_to_react', false),
+  doubleTapReaction<String>('app.compose.double_tap_reaction', '❤️'),
+  benchmarksInLogs<bool>('app.compose.benchmarks_in_logs', false),
+  autoSendErrorReports<bool?>('app.compose.auto_send_eror_reports', null),
+  knownErrorHashes<List<String>>('app.compose.known_crash_hashes', []),
+  checkForUpdates<bool>('app.compose.check_for_updates', true),
+  lastUpdateCheckDate<String>('app.compose.last_update_check_date', ''),
+  fallbackLiveKitInstance<String>('app.compose.fallback_live_kit_instance', ''),
+  roomCreationMaxInvite<int>('app.compose.room_creation_max_invite', 10);
 
   final String key;
   final T _defaultValue;

@@ -3,7 +3,7 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/utils/size_string.dart';
+import 'package:compose/utils/size_string.dart';
 import 'package:flutter_test/flutter_test.dart';
 
 void main() {

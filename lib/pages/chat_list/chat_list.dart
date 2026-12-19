@@ -8,23 +8,23 @@
 import 'dart:async';
 
 import 'package:collection/collection.dart';
+import 'package:compose/config/app_config.dart';
+import 'package:compose/config/themes.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/pages/chat_list/chat_list_view.dart';
+import 'package:compose/utils/error_reporter.dart';
+import 'package:compose/utils/localized_exception_extension.dart';
+import 'package:compose/utils/matrix_sdk_extensions/matrix_locals.dart';
+import 'package:compose/utils/platform_infos.dart';
+import 'package:compose/utils/position_from_build_context.dart';
+import 'package:compose/utils/show_scaffold_dialog.dart';
+import 'package:compose/utils/show_update_snackbar.dart';
+import 'package:compose/widgets/adaptive_dialogs/show_modal_action_popup.dart';
+import 'package:compose/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
+import 'package:compose/widgets/adaptive_dialogs/show_text_input_dialog.dart';
+import 'package:compose/widgets/future_loading_dialog.dart';
+import 'package:compose/widgets/share_scaffold_dialog.dart';
 import 'package:cross_file/cross_file.dart';
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/chat_list/chat_list_view.dart';
-import 'package:fluffychat/utils/error_reporter.dart';
-import 'package:fluffychat/utils/localized_exception_extension.dart';
-import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
-import 'package:fluffychat/utils/position_from_build_context.dart';
-import 'package:fluffychat/utils/show_scaffold_dialog.dart';
-import 'package:fluffychat/utils/show_update_snackbar.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_modal_action_popup.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_text_input_dialog.dart';
-import 'package:fluffychat/widgets/future_loading_dialog.dart';
-import 'package:fluffychat/widgets/share_scaffold_dialog.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_callkit_incoming/entities/entities.dart';
 import 'package:flutter_callkit_incoming/flutter_callkit_incoming.dart';
@@ -177,7 +177,7 @@ class ChatListController extends State<ChatList>
   QueryPublicRoomsResponse? roomSearchResult;
 
   bool isSearching = false;
-  static const String _serverStoreNamespace = 'im.fluffychat.search.server';
+  static const String _serverStoreNamespace = 'app.compose.chat.search.server';
 
   Future<void> setServer() async {
     final matrix = Matrix.of(context);

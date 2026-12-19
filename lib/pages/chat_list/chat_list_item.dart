@@ -3,15 +3,15 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/chat_list/active_call_indicator.dart';
-import 'package:fluffychat/pages/chat_list/unread_bubble.dart';
-import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
-import 'package:fluffychat/utils/matrix_sdk_extensions/matrix_locals.dart';
-import 'package:fluffychat/utils/room_status_extension.dart';
-import 'package:fluffychat/widgets/hover_builder.dart';
-import 'package:fluffychat/widgets/typing_animation.dart';
+import 'package:compose/config/app_config.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/pages/chat_list/active_call_indicator.dart';
+import 'package:compose/pages/chat_list/unread_bubble.dart';
+import 'package:compose/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
+import 'package:compose/utils/matrix_sdk_extensions/matrix_locals.dart';
+import 'package:compose/utils/room_status_extension.dart';
+import 'package:compose/widgets/hover_builder.dart';
+import 'package:compose/widgets/typing_animation.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';

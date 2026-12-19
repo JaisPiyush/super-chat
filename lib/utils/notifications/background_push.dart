@@ -11,16 +11,16 @@ import 'dart:io';
 import 'dart:isolate';
 import 'dart:ui';
 
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/main.dart';
-import 'package:fluffychat/utils/notifications/fcm.dart';
-import 'package:fluffychat/utils/notifications/notification_background_handler.dart';
-import 'package:fluffychat/utils/notifications/push_helper.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
-import 'package:fluffychat/widgets/fluffy_chat_app.dart';
-import 'package:fluffychat/widgets/matrix.dart';
+import 'package:compose/config/app_config.dart';
+import 'package:compose/config/setting_keys.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/main.dart';
+import 'package:compose/utils/notifications/fcm.dart';
+import 'package:compose/utils/notifications/notification_background_handler.dart';
+import 'package:compose/utils/notifications/push_helper.dart';
+import 'package:compose/utils/platform_infos.dart';
+import 'package:compose/widgets/fluffy_chat_app.dart';
+import 'package:compose/widgets/matrix.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:http/http.dart' as http;
 import 'package:material_ui/material_ui.dart';
@@ -223,8 +223,8 @@ class BackgroundPush {
     final legacyPushers = pushers.where(
       (pusher) =>
           pusher.appId == thisAppId || // To migrate older app-id format:
-          ((pusher.appId == 'chat.fluffy.fluffychat.data_message' ||
-                  pusher.appId == 'chat.fluffy.fluffychat') &&
+          ((pusher.appId == 'app.compose.chat.data_message' ||
+                  pusher.appId == 'app.compose.chat') &&
               pusher.pushkey == token),
     );
     for (final pusher in legacyPushers) {

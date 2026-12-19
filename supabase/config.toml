@@ -1,0 +1,6 @@
+# Used only by the Supabase CLI for migrations against the cloud project (free tier).
+# We don't run the local Supabase stack; see scripts/supabase-setup.sh.
+project_id = "super-chat"
+
+[db]
+major_version = 15

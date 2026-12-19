@@ -8,14 +8,14 @@ import 'dart:isolate';
 import 'dart:ui';
 
 import 'package:collection/collection.dart';
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/utils/client_manager.dart';
-import 'package:fluffychat/utils/error_reporter.dart';
-import 'package:fluffychat/utils/notifications/background_push.dart';
-import 'package:fluffychat/utils/notifications/notification_background_handler.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
-import 'package:fluffychat/utils/start_push_foreground_service.dart';
-import 'package:fluffychat/utils/supabase_service.dart';
+import 'package:compose/config/app_config.dart';
+import 'package:compose/utils/client_manager.dart';
+import 'package:compose/utils/error_reporter.dart';
+import 'package:compose/utils/notifications/background_push.dart';
+import 'package:compose/utils/notifications/notification_background_handler.dart';
+import 'package:compose/utils/platform_infos.dart';
+import 'package:compose/utils/start_push_foreground_service.dart';
+import 'package:compose/utils/supabase_service.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import 'package:flutter_vodozemac/flutter_vodozemac.dart' as vod;
@@ -124,11 +124,11 @@ Future<void> startGui(List<Client> clients, SharedPreferences store) async {
   if (PlatformInfos.supportsAppLock) {
     try {
       pin = await const FlutterSecureStorage().read(
-        key: 'chat.fluffy.app_lock',
+        key: 'app.compose.app_lock',
       );
       useBiometrics =
           (await const FlutterSecureStorage().read(
-            key: 'chat.fluffy.use_biometrics',
+            key: 'app.compose.use_biometrics',
           )) ==
           'true';
     } catch (e, s) {

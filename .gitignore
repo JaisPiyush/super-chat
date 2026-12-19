@@ -125,24 +125,14 @@ local.properties
 # macOS
 **/Flutter/ephemeral/
 **/Pods/
-**/macos/Flutter/GeneratedPluginRegistrant.swift
-**/macos/Flutter/ephemeral
 **/xcuserdata/
 
 # Swift package manager (for code indexing)
 **/.build/
 
 # Windows
-**/windows/flutter/ephemeral/
-**/windows/flutter/generated_plugin_registrant.cc
-**/windows/flutter/generated_plugin_registrant.h
-**/windows/flutter/generated_plugins.cmake
 
 # Linux
-**/linux/flutter/ephemeral/
-**/linux/flutter/generated_plugin_registrant.cc
-**/linux/flutter/generated_plugin_registrant.h
-**/linux/flutter/generated_plugins.cmake
 
 # Coverage
 coverage/
@@ -209,4 +199,8 @@ test/vodozemac
 .fvm/
 
 # Copied in by scripts/add-firebase-messaging.sh
-android/app/src/main/kotlin/chat/fluffy/fluffychat/FcmPushService.kt
+android/app/src/main/kotlin/app/compose/chat/FcmPushService.kt
+
+# Local secrets
+.env
+supabase/.temp/

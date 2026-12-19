@@ -5,15 +5,15 @@
 
 import 'dart:developer';
 
+import 'package:compose/config/app_config.dart';
+import 'package:compose/config/routes.dart';
+import 'package:compose/config/setting_keys.dart';
+import 'package:compose/config/themes.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/widgets/app_lock.dart';
+import 'package:compose/widgets/layouts/call_overlay.dart';
+import 'package:compose/widgets/theme_builder.dart';
 import 'package:cupertino_ui/cupertino_ui.dart';
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/routes.dart';
-import 'package:fluffychat/config/setting_keys.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/widgets/app_lock.dart';
-import 'package:fluffychat/widgets/layouts/call_overlay.dart';
-import 'package:fluffychat/widgets/theme_builder.dart';
 import 'package:flutter_localizations/flutter_localizations.dart' as legacy;
 import 'package:go_router/go_router.dart';
 import 'package:material_ui/material_ui.dart';
@@ -53,7 +53,7 @@ class FluffyChatApp extends StatelessWidget {
       // Workaround for content sharings passed to go router:
       if ({
         'content',
-        'sharemedia-im.fluffychat.app',
+        'sharemedia-app.compose.chat',
       }.contains(state.uri.scheme)) {
         Logs().d('Ignore content sharing handling in go router', state.uri);
         return '/';

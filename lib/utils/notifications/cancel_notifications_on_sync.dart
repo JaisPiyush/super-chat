@@ -3,9 +3,9 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/notifications/push_helper.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/utils/notifications/push_helper.dart';
+import 'package:compose/utils/platform_infos.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:matrix/matrix_api_lite/model/sync_update.dart';
 import 'package:matrix/matrix_api_lite/utils/try_get_map_extension.dart';

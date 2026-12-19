@@ -6,12 +6,12 @@
 import 'dart:async';
 
 import 'package:collection/collection.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/utils/file_selector.dart';
+import 'package:compose/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
+import 'package:compose/widgets/adaptive_dialogs/show_text_input_dialog.dart';
+import 'package:compose/widgets/future_loading_dialog.dart';
 import 'package:file_picker/file_picker.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/utils/file_selector.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_ok_cancel_alert_dialog.dart';
-import 'package:fluffychat/widgets/adaptive_dialogs/show_text_input_dialog.dart';
-import 'package:fluffychat/widgets/future_loading_dialog.dart';
 import 'package:go_router/go_router.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:material_ui/material_ui.dart';

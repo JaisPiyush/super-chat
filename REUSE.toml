@@ -19,13 +19,9 @@ path = [
     ".metadata",
     "android/**",
     "ios/**",
-    "linux/**",
-    "macos/**",
     "integration_test/.gitignore",
     "integration_test/data/**",
     "integration_test/synapse/**",
-    "snap/**",
-    "windows/**",
     "web/**",
     "test/metadata/**"
 ]
@@ -53,11 +49,9 @@ path = [
     "assets/logo/*/logo**",
     "android/app/src/main/res/mipmap**/**",
     "ios/Runner/Assets.xcassets/AppIcon.appiconset/**",
-    "macos/Runner/Assets.xcassets/AppIcon.appiconset/**",
     "web/icons/**",
     "web/splash/**",
     "snap/gui/*.png",
-    "windows/runner/resources/app_icon.ico",
 ]
 precedence = "aggregate"
 SPDX-FileCopyrightText = "2017-Present Fabiyamada"

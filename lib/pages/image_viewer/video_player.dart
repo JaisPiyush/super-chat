@@ -7,10 +7,10 @@ import 'dart:async';
 import 'dart:io';
 
 import 'package:chewie/chewie.dart';
-import 'package:fluffychat/utils/localized_exception_extension.dart';
-import 'package:fluffychat/utils/matrix_sdk_extensions/event_extension.dart';
-import 'package:fluffychat/utils/platform_infos.dart';
-import 'package:fluffychat/widgets/blur_hash.dart';
+import 'package:compose/utils/localized_exception_extension.dart';
+import 'package:compose/utils/matrix_sdk_extensions/event_extension.dart';
+import 'package:compose/utils/platform_infos.dart';
+import 'package:compose/widgets/blur_hash.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';

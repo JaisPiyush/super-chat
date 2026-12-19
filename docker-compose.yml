@@ -1,0 +1,89 @@
+# Matrix homeserver (Synapse) + mautrix-whatsapp bridge.
+# Used both for local development and for self-hosting.
+#
+#   docker compose up -d
+#   -> homeserver on http://localhost:8008 (server name: localhost)
+#
+# Before exposing this to the internet, read docker/README.md.
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      # Creates the `synapse` and `mautrix_whatsapp` databases on first start.
+      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # One-shot: the data volume is created root-owned, but Synapse runs as UID 991.
+  synapse-init:
+    image: alpine:3
+    command: chown -R 991:991 /data
+    volumes:
+      - synapse-data:/data
+
+  synapse:
+    image: matrixdotorg/synapse:latest
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      synapse-init:
+        condition: service_completed_successfully
+    ports:
+      # Bound to localhost only; put a reverse proxy in front for public access.
+      - "${BIND_ADDRESS:-127.0.0.1}:${SYNAPSE_PORT:-8008}:8008"
+      # Sygnal shares this container's network (see below), so its port is published here.
+      - "${BIND_ADDRESS:-127.0.0.1}:${SYGNAL_PORT:-5001}:5001"
+    volumes:
+      - synapse-data:/data
+      - ./docker/synapse/homeserver.yaml:/data/homeserver.yaml:ro
+      - ./docker/appservices:/appservices:ro
+    healthcheck:
+      test: ["CMD-SHELL", "curl -fSs http://localhost:8008/health || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+      start_period: 20s
+
+  mautrix-whatsapp:
+    image: dock.mau.dev/mautrix/whatsapp:latest
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+      synapse:
+        condition: service_healthy
+    volumes:
+      - ./docker/mautrix-whatsapp:/data
+
+  # Push gateway (FCM/APNs). Optional: needs Firebase credentials, so it is
+  # only started with `docker compose --profile push up -d`.
+  # See docker/sygnal/sygnal.yaml and docker/README.md.
+  sygnal:
+    image: matrixdotorg/sygnal:latest
+    profiles: ["push"]
+    restart: unless-stopped
+    environment:
+      SYGNAL_CONF: /sygnal.yaml
+    # Share Synapse's network namespace so `http://localhost:5001` reaches Sygnal
+    # from the host AND from Synapse (the app registers that URL as the push gateway).
+    network_mode: "service:synapse"
+    depends_on:
+      synapse:
+        condition: service_healthy
+    volumes:
+      - ./docker/sygnal/sygnal.yaml:/sygnal.yaml:ro
+      - ./docker/sygnal/secrets:/secrets:ro
+
+volumes:
+  postgres-data:
+  synapse-data:

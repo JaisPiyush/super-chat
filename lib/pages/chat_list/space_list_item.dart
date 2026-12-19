@@ -3,14 +3,14 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/l10n/l10n.dart';
-import 'package:fluffychat/pages/chat_list/active_call_indicator.dart';
-import 'package:fluffychat/pages/chat_list/unread_bubble.dart';
-import 'package:fluffychat/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
-import 'package:fluffychat/utils/string_color.dart';
-import 'package:fluffychat/widgets/avatar.dart';
-import 'package:fluffychat/widgets/hover_builder.dart';
+import 'package:compose/config/app_config.dart';
+import 'package:compose/l10n/l10n.dart';
+import 'package:compose/pages/chat_list/active_call_indicator.dart';
+import 'package:compose/pages/chat_list/unread_bubble.dart';
+import 'package:compose/utils/matrix_live_kit_calls/matrix_live_kit_call.dart';
+import 'package:compose/utils/string_color.dart';
+import 'package:compose/widgets/avatar.dart';
+import 'package:compose/widgets/hover_builder.dart';
 import 'package:flutter/services.dart';
 import 'package:material_ui/material_ui.dart';
 import 'package:matrix/matrix.dart';

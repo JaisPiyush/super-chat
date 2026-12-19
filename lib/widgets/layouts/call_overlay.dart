@@ -3,10 +3,10 @@
 //
 // SPDX-License-Identifier: AGPL-3.0-or-later
 
-import 'package:fluffychat/config/app_config.dart';
-import 'package:fluffychat/config/themes.dart';
-import 'package:fluffychat/pages/call/call_page.dart';
-import 'package:fluffychat/widgets/matrix.dart';
+import 'package:compose/config/app_config.dart';
+import 'package:compose/config/themes.dart';
+import 'package:compose/pages/call/call_page.dart';
+import 'package:compose/widgets/matrix.dart';
 import 'package:material_ui/material_ui.dart';
 
 class CallOverlay extends StatelessWidget {

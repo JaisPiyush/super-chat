@@ -10,4 +10,4 @@ cd "$(dirname "$0")/.."
 
 flutter pub add fcm_shared_isolate:4.0.0
 cp scripts/firebase/fcm.dart lib/utils/notifications/fcm.dart
-cp scripts/firebase/FcmPushService.kt android/app/src/main/kotlin/chat/fluffy/fluffychat/FcmPushService.kt
+cp scripts/firebase/FcmPushService.kt android/app/src/main/kotlin/app/compose/chat/FcmPushService.kt

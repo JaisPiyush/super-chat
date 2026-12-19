@@ -5,7 +5,7 @@
 
 // ignore_for_file: depend_on_referenced_packages
 
-import 'package:fluffychat/config/setting_keys.dart';
+import 'package:compose/config/setting_keys.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:matrix/encryption/utils/key_verification.dart';
 import 'package:matrix/matrix.dart';

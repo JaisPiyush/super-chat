@@ -28,7 +28,7 @@ def setup_signing()
       use_automatic_signing: false,
       path: "Runner.xcodeproj",
       targets: "Runner",
-      profile_name: "match AppStore im.fluffychat.app",
+      profile_name: "match AppStore app.compose.chat",
       code_sign_identity: "Apple Distribution",
       build_configurations: "Release"
     )
@@ -36,7 +36,7 @@ def setup_signing()
       use_automatic_signing: false,
       path: "Runner.xcodeproj",
       targets: "FluffyChat Share",
-      profile_name: "match AppStore im.fluffychat.app.FluffyChat-Share",
+      profile_name: "match AppStore app.compose.chat.Share",
       code_sign_identity: "Apple Distribution",
       build_configurations: "Release"
     )
@@ -44,7 +44,7 @@ def setup_signing()
       use_automatic_signing: false,
       path: "Runner.xcodeproj",
       targets: "Notification Service Extension",
-      profile_name: "match AppStore im.fluffychat.app.Notification-Service-Extension",
+      profile_name: "match AppStore app.compose.chat.Notification-Service-Extension",
       code_sign_identity: "Apple Distribution",
       build_configurations: "Release"
     )
