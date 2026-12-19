@@ -26,3 +26,9 @@ docker compose up -d
    put an HTTPS reverse proxy in front and change `pushNotificationsGatewayUrl` in `lib/config/setting_keys.dart`.
 
 Ports are published on 127.0.0.1 only (`BIND_ADDRESS` in `.env`).
+
+## Create the bridge admin account
+```sh
+scripts/create-matrix-user.sh admin          # prompts for a password -> @admin:localhost
+scripts/create-matrix-user.sh alice secret   # any other user
+```
